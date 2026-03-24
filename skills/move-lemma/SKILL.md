@@ -105,6 +105,14 @@ lean_local_search <lemma-name>
 
 Add the import to any file that references the lemma and no longer has a transitive path to it.
 
+## Step 8: Commit the new files
+
+**If you have added new files**:
+
+1. Run `git add <path>` for every new file you created.
+
+2. Run `lake exe mk_all --git` to regenerate the import file.
+
 ## Notes
 
 - Do not import files from outside `<root>/Mathlib/` in the mirror tree files — this is a hard constraint.
