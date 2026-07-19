@@ -22,6 +22,11 @@ Always read the full file context around changed lines before commenting.
 
 Work through the following categories in order. Report findings grouped by category.
 
+### 0. Is the PR up to date?
+
+- [ ] There are no merge conflicts with the target branch.
+- [ ] All CI are passing.
+
 ### 1. Style
 
 Reference: https://leanprover-community.github.io/contribute/style.html
